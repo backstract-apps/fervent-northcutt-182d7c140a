@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: fervent-northcutt-182d7c140a-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: fervent-northcutt-182d7c140a
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
